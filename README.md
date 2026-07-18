@@ -4,7 +4,7 @@ Concept completo di un e-commerce dedicato alle eccellenze gastronomiche dell'Al
 
 La demo comprende inoltre pagine dedicate a storia, produttori, spedizioni, FAQ e contatti, più un marketplace per rivenditori con candidatura e simulatore delle commissioni sul venduto.
 
-Concept ideato da **Davide Loddi e Luigi Laterza**. Le immagini in `assets/products` sono mockup originali generati per questa demo e sono disponibili anche nel pacchetto `radici-alte-pack-foto.zip`.
+Concept ideato da **Davide Loddi e Luigi Laterza**. Le immagini in `assets/products` sono mockup originali generati per questa demo. Il pacchetto ZIP completo resta disponibile localmente, ma non viene pubblicato perché supera il limite di 25 MiB per singolo asset di Cloudflare Workers.
 
 ## Demo locale
 
