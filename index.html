@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Radici Alte — sapori autentici dell'Alto Piemonte, dalle valli alla tua tavola." />
+  <title>Radici Alte | Bottega dell'Alto Piemonte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="brand.css" />
+</head>
+<body>
+  <div class="announcement">Spedizione gratuita da €69 · Consegna refrigerata in tutta Italia</div>
+  <header class="nav wrap">
+    <a class="brand logo-brand" href="#"><img src="assets/logo-radici-alte.png" alt="Radici Alte — Bottega dell'Alto Piemonte"></a>
+    <nav><a href="storia.html">La nostra storia</a><a href="#prodotti">La bottega</a><a href="produttori.html">Produttori</a><a href="rivenditori.html">Vendi con noi</a></nav>
+    <button class="cart-button" id="cartButton" aria-label="Apri carrello">Carrello <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content wrap">
+        <p class="eyebrow">Dalle valli, con rispetto</p>
+        <h1>L'Alto Piemonte<br><em>si porta a tavola.</em></h1>
+        <p class="hero-copy">Formaggi d'alpeggio, salumi, riso e dolcezze. Piccoli produttori, grandi storie, un territorio da assaporare.</p>
+        <a class="primary" href="#prodotti">Scopri la bottega <span>→</span></a>
+      </div>
+      <div class="hero-note"><b>45°42' N</b><span>Tra Monte Rosa e pianura</span></div>
+    </section>
+
+    <section class="manifesto wrap" id="storia">
+      <p class="section-number">01 — IL NOSTRO PERCHÉ</p>
+      <div><h2>Qui il tempo ha<br>ancora un sapore.</h2></div>
+      <div class="manifesto-copy"><p>Radici Alte nasce da un viaggio tra alpeggi, risaie e botteghe di paese. Abbiamo incontrato persone che custodiscono gesti antichi e materie prime straordinarie.</p><p>Portiamo le loro storie sulla tua tavola, selezionando solo prodotti autentici, tracciabili e fatti con rispetto.</p><a href="#territorio">Conosci i nostri produttori →</a></div>
+    </section>
+
+    <section class="shop-section" id="prodotti">
+      <div class="wrap">
+        <div class="section-head"><div><p class="section-number">02 — LA SELEZIONE</p><h2>La dispensa del territorio</h2></div><p>Scelti uno a uno.<br>Spediti con cura.</p></div>
+        <div class="filters" id="filters"><button class="active" data-filter="tutti">Tutto</button><button data-filter="formaggi">Formaggi</button><button data-filter="salumi">Salumi</button><button data-filter="dispensa">Dispensa</button><button data-filter="dolci">Dolci</button></div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <section class="territory" id="territorio">
+      <div class="territory-photo"></div>
+      <div class="territory-content"><p class="section-number">03 — LE PERSONE</p><blockquote>“Non vendiamo solo prodotti. Condividiamo il lavoro, i luoghi e le scelte di chi li crea.”</blockquote><div class="producer"><span>DL</span><p><b>Davide Loddi & Luigi Laterza</b><br>Fondatori di Radici Alte</p></div></div>
+    </section>
+
+    <section class="values wrap"><article><b>01</b><h3>Origine garantita</h3><p>Conosciamo ogni produttore e la storia di ogni prodotto.</p></article><article><b>02</b><h3>Piccole produzioni</h3><p>Lotti limitati, lavorazioni artigianali, stagioni rispettate.</p></article><article><b>03</b><h3>Spedizione curata</h3><p>Imballaggi sostenibili e catena del freddo sempre protetta.</p></article></section>
+  </main>
+
+  <footer><div class="wrap footer-grid"><div><div class="brand footer-brand">RADICI <span>ALTE</span><small>Bottega dell'Alto Piemonte</small></div><p class="founders">Un progetto nato tra territorio e innovazione,<br>ideato da <strong>Davide Loddi</strong> e <strong>Luigi Laterza</strong>.</p></div><div><b>Esplora</b><a href="#prodotti">La bottega</a><a href="storia.html">La nostra storia</a><a href="produttori.html">I produttori</a><a href="rivenditori.html">Vendi con noi</a></div><div><b>Aiuto</b><a href="spedizioni.html">Spedizioni</a><a href="faq.html">FAQ</a><a href="contatti.html">Contatti</a></div><div><b>Lettere dalle valli</b><p>Storie, ricette e nuovi arrivi. Niente rumore.</p><form id="newsletter"><input type="email" placeholder="La tua email" required><button>→</button></form></div></div><div class="wrap footer-bottom"><span>© 2026 Radici Alte · Loddi & Laterza</span><span>Alto Piemonte, Italia · Instagram · Facebook</span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-hidden="true"><div class="cart-head"><div><small>LA TUA SELEZIONE</small><h2>Il carrello</h2></div><button id="closeCart">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-empty" id="cartEmpty"><span>◇</span><h3>Il tuo carrello è vuoto</h3><p>Scegli qualcosa di buono dalla nostra dispensa.</p></div><div class="cart-footer" id="cartFooter"><div><span>Subtotale</span><b id="subtotal">€0,00</b></div><small>Spedizione calcolata al checkout</small><button class="primary checkout-btn" id="checkoutButton">Vai al checkout →</button></div></aside>
+
+  <div class="checkout" id="checkout"><div class="checkout-top"><button id="backToCart">← Torna alla borsa</button><span class="brand">RADICI <i>ALTE</i></span><span>Pagamento sicuro 🔒</span></div><div class="checkout-grid"><section><p class="step-label">CHECKOUT · DEMO</p><h2>Dove spediamo?</h2><form id="checkoutForm"><div class="two"><label>Nome<input name="name" required placeholder="Mario"></label><label>Cognome<input required placeholder="Rossi"></label></div><label>Email<input type="email" required placeholder="mario@email.it"></label><label>Indirizzo<input required placeholder="Via, numero civico"></label><div class="three"><label>CAP<input required pattern="[0-9]{5}" placeholder="10100"></label><label>Città<input required placeholder="Torino"></label><label>Provincia<input required maxlength="2" placeholder="TO"></label></div><h3>Come vuoi pagare?</h3><label class="payment selected"><input type="radio" checked> <span>💳 Carta di credito o debito</span><b>VISA · MC</b></label><div class="card-fields"><label>Numero carta<input required inputmode="numeric" placeholder="4242 4242 4242 4242"></label><div class="two"><label>Scadenza<input required placeholder="12/29"></label><label>CVV<input required placeholder="123"></label></div></div><button class="primary pay-button" id="payButton">Paga <span id="payTotal"></span> · Simulazione</button><p class="demo-note">Questa è una demo: nessun pagamento reale verrà effettuato.</p></form></section><aside class="order-summary"><h3>Il tuo ordine</h3><div id="summaryItems"></div><div class="summary-line"><span>Subtotale</span><span id="summarySubtotal"></span></div><div class="summary-line"><span>Spedizione</span><span id="shipping"></span></div><div class="summary-line total"><b>Totale</b><b id="summaryTotal"></b></div><div class="free-shipping" id="freeShipping"></div></aside></div></div>
+
+  <div class="success" id="success"><div class="success-card"><span class="success-icon">✓</span><p class="section-number">ORDINE CONFERMATO · DEMO</p><h2>Grazie, <span id="customerName"></span>.</h2><p>Il tuo viaggio nei sapori dell'Alto Piemonte sta per iniziare. Abbiamo inviato il riepilogo alla tua email.</p><div class="order-number">Ordine <b>#RA-2026-0148</b></div><button class="primary" id="continueShopping">Torna alla bottega</button></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
