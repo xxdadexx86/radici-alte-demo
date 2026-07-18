@@ -10,14 +10,19 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="brand.css" />
+  <link rel="stylesheet" href="ecommerce.css" />
 </head>
 <body>
   <div class="announcement">Spedizione gratuita da €69 · Consegna refrigerata in tutta Italia</div>
-  <header class="nav wrap">
+  <header class="nav wrap ecommerce-nav">
+    <button class="menu-toggle" id="menuToggle" aria-label="Apri menu">☰</button>
     <a class="brand logo-brand" href="#"><img src="assets/logo-radici-alte.png" alt="Radici Alte — Bottega dell'Alto Piemonte"></a>
     <nav><a href="storia.html">La nostra storia</a><a href="#prodotti">La bottega</a><a href="produttori.html">Produttori</a><a href="rivenditori.html">Vendi con noi</a></nav>
     <button class="cart-button" id="cartButton" aria-label="Apri carrello">Carrello <span id="cartCount">0</span></button>
   </header>
+  <div class="mobile-menu" id="mobileMenu"><div class="mobile-menu-head"><b>Esplora Radici Alte</b><button id="closeMenu">×</button></div><a href="#prodotti">Tutti i prodotti</a><a href="storia.html">La nostra storia</a><a href="produttori.html">I produttori</a><a href="rivenditori.html">Vendi con noi</a><a href="spedizioni.html">Spedizioni</a><a href="faq.html">FAQ</a></div>
+  <div class="search-bar"><div class="wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Cerca riso, formaggi, vino, produttori..."><button id="searchButton">Cerca</button></div></div>
+  <div class="category-rail"><div class="wrap"><a href="#prodotti" data-quick-filter="tutti">Tutti</a><a href="#prodotti" data-quick-filter="vini">Vini Alto Piemonte</a><a href="#prodotti" data-quick-filter="formaggi">Formaggi</a><a href="#prodotti" data-quick-filter="salumi">Salumi</a><a href="#prodotti" data-quick-filter="dispensa">Dispensa</a><a href="#prodotti" data-quick-filter="dolci">Dolci</a><a href="rivenditori.html">Vendi con noi</a></div></div>
 
   <main>
     <section class="hero">
@@ -38,8 +43,8 @@
 
     <section class="shop-section" id="prodotti">
       <div class="wrap">
-        <div class="section-head"><div><p class="section-number">02 — LA SELEZIONE</p><h2>La dispensa del territorio</h2></div><p>Scelti uno a uno.<br>Spediti con cura.</p></div>
-        <div class="filters" id="filters"><button class="active" data-filter="tutti">Tutto</button><button data-filter="formaggi">Formaggi</button><button data-filter="salumi">Salumi</button><button data-filter="dispensa">Dispensa</button><button data-filter="dolci">Dolci</button></div>
+        <div class="section-head"><div><p class="section-number">02 — LA SELEZIONE</p><h2>La dispensa del territorio</h2><p class="catalog-count" id="catalogCount"></p></div><p>Scelti uno a uno.<br>Spediti con cura.</p></div>
+        <div class="filters" id="filters"><button class="active" data-filter="tutti">Tutto</button><button data-filter="vini">Vini</button><button data-filter="formaggi">Formaggi</button><button data-filter="salumi">Salumi</button><button data-filter="dispensa">Dispensa</button><button data-filter="dolci">Dolci</button></div>
         <div class="products" id="products"></div>
       </div>
     </section>
@@ -61,6 +66,7 @@
 
   <div class="success" id="success"><div class="success-card"><span class="success-icon">✓</span><p class="section-number">ORDINE CONFERMATO · DEMO</p><h2>Grazie, <span id="customerName"></span>.</h2><p>Il tuo viaggio nei sapori dell'Alto Piemonte sta per iniziare. Abbiamo inviato il riepilogo alla tua email.</p><div class="order-number">Ordine <b>#RA-2026-0148</b></div><button class="primary" id="continueShopping">Torna alla bottega</button></div></div>
   <div class="toast" id="toast"></div>
+  <div class="product-modal" id="productModal" aria-hidden="true"><div class="product-modal-card"><button class="modal-close" id="closeProduct">×</button><div id="productDetail"></div></div></div>
   <script src="app.js"></script>
 </body>
 </html>
